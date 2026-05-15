@@ -1,0 +1,316 @@
+export const memberProfile = {
+  id: 'MEM-2026-014',
+  fullName: 'Aminata Koné',
+  role: 'Adhérente active',
+  userType: 'Membre',
+  community: 'Mutuelle Communautaire de Yopougon',
+  joinDate: '12 mars 2023',
+  phone: '+225 07 12 34 56 78',
+  email: 'aminata.kone@mutuelle.ci',
+  neighborhood: 'Yopougon Siporex',
+  beneficiaryCount: 4,
+  monthlyContribution: 5000,
+  contributionStatus: 'À jour',
+  nextDueDate: '05 mai 2026',
+  solidarityLevel: 'Éligible aux prestations de base et d’urgence',
+  outstandingBalance: '0 FCFA',
+  avatarInitials: 'AK',
+};
+
+export const dashboardStats = [
+  {
+    id: 'cotisations',
+    label: 'Cotisation mensuelle',
+    value: '5 000 FCFA',
+    detail: 'Prélevée le 03 avril 2026',
+    trend: 'stable',
+    status: 'success',
+  },
+  {
+    id: 'solde-solidaire',
+    label: 'Fonds solidaire',
+    value: '128 500 FCFA',
+    detail: 'Part mobilisable pour les aides urgentes',
+    trend: 'up',
+    status: 'info',
+  },
+  {
+    id: 'demandes',
+    label: 'Demandes en cours',
+    value: '2',
+    detail: '1 étude sociale, 1 suivi médical',
+    trend: 'neutral',
+    status: 'warning',
+  },
+  {
+    id: 'participation',
+    label: 'Taux de participation',
+    value: '92 %',
+    detail: 'Présence aux réunions communautaires',
+    trend: 'up',
+    status: 'success',
+  },
+];
+
+export const paymentTypes = [
+  {
+    id: 'mensuelle',
+    label: 'Cotisation mensuelle',
+    amount: 5000,
+    periodicity: 'Mensuelle',
+    description: 'Contribution de base pour rester membre actif.',
+  },
+  {
+    id: 'solidarite',
+    label: 'Fonds de solidarité',
+    amount: 2000,
+    periodicity: 'Ponctuelle',
+    description: 'Participation volontaire pour les aides urgentes.',
+  },
+  {
+    id: 'carte',
+    label: 'Frais de carte',
+    amount: 1500,
+    periodicity: 'Annuelle',
+    description: 'Renouvellement de la carte et du registre.',
+  },
+];
+
+export const recentPayments = [
+  {
+    id: 'PAY-240401',
+    month: 'Avril 2026',
+    amount: 5000,
+    method: 'Mobile Money',
+    operator: 'Orange Money',
+    paidAt: '03 avril 2026',
+    reference: 'OM-93827411',
+    status: 'Payée',
+  },
+  {
+    id: 'PAY-240305',
+    month: 'Mars 2026',
+    amount: 5000,
+    method: 'Carte bancaire',
+    operator: 'Visa',
+    paidAt: '05 mars 2026',
+    reference: 'CB-55281094',
+    status: 'Payée',
+  },
+  {
+    id: 'PAY-240206',
+    month: 'Février 2026',
+    amount: 5000,
+    method: 'Espèces',
+    operator: 'Agence locale',
+    paidAt: '06 février 2026',
+    reference: 'AG-240206-17',
+    status: 'Payée',
+  },
+  {
+    id: 'PAY-240109',
+    month: 'Janvier 2026',
+    amount: 5000,
+    method: 'Mobile Money',
+    operator: 'MTN MoMo',
+    paidAt: '09 janvier 2026',
+    reference: 'MOMO-11820476',
+    status: 'Payée',
+  },
+];
+
+export const pendingPayments = [
+  {
+    id: 'PAY-PEND-001',
+    memberName: 'Aminata Koné',
+    period: 'Mai 2026',
+    amount: 5000,
+    method: 'Mobile Money',
+    reference: 'OM-20498412',
+    submittedAt: '16 avril 2026',
+    proofUrl: 'https://example.com/preuve-om-20498412.jpg',
+    status: 'En attente',
+  },
+  {
+    id: 'PAY-PEND-002',
+    memberName: 'Bamba Traoré',
+    period: 'Mai 2026',
+    amount: 7000,
+    method: 'Virement',
+    reference: 'VIR-77450211',
+    submittedAt: '15 avril 2026',
+    proofUrl: 'https://example.com/preuve-vir-77450211.pdf',
+    status: 'À vérifier',
+  },
+];
+
+export const supportRequests = [
+  {
+    id: 'SUP-2026-021',
+    title: 'Appui médical pour hospitalisation',
+    category: 'Santé',
+    requester: 'Aminata Koné',
+    amountRequested: 75000,
+    submittedAt: '29 mars 2026',
+    status: 'En étude',
+    priority: 'Élevée',
+    currentStep: 'Analyse du dossier médical',
+    notes: 'Les justificatifs ont été transmis au comité social.',
+  },
+  {
+    id: 'SUP-2026-014',
+    title: 'Aide exceptionnelle pour frais scolaires',
+    category: 'Éducation',
+    requester: 'Aminata Koné',
+    amountRequested: 40000,
+    submittedAt: '18 février 2026',
+    status: 'Validée',
+    priority: 'Moyenne',
+    currentStep: 'Décaissement prévu le 20 avril',
+    notes: 'Validation approuvée lors de la réunion mensuelle.',
+  },
+  {
+    id: 'SUP-2026-009',
+    title: 'Soutien alimentaire temporaire',
+    category: 'Solidarité',
+    requester: 'Ménage Koné',
+    amountRequested: 25000,
+    submittedAt: '07 janvier 2026',
+    status: 'Clôturée',
+    priority: 'Normale',
+    currentStep: 'Aide reçue',
+    notes: 'Distribution effectuée par le comité de quartier.',
+  },
+];
+
+export const memberDirectory = [
+  memberProfile,
+  {
+    id: 'MEM-2026-015',
+    fullName: 'Bamba Traoré',
+    role: 'Délégué de zone',
+    userType: 'Administrateur',
+    community: 'Mutuelle Communautaire de Yopougon',
+    joinDate: '04 janvier 2022',
+    phone: '+225 05 21 33 44 55',
+    email: 'bamba.traore@mutuelle.ci',
+    neighborhood: 'Yopougon Sideci',
+    beneficiaryCount: 3,
+    monthlyContribution: 7000,
+    contributionStatus: 'En vérification',
+    nextDueDate: '05 mai 2026',
+    solidarityLevel: 'Accès complet au bureau',
+    avatarInitials: 'BT',
+  },
+  {
+    id: 'MEM-2026-016',
+    fullName: 'Awa Coulibaly',
+    role: 'Adhérente active',
+    userType: 'Membre',
+    community: 'Mutuelle Communautaire de Yopougon',
+    joinDate: '17 août 2024',
+    phone: '+225 07 01 22 33 44',
+    email: 'awa.coulibaly@mutuelle.ci',
+    neighborhood: 'Yopougon Sicogi',
+    beneficiaryCount: 2,
+    monthlyContribution: 5000,
+    contributionStatus: 'À jour',
+    nextDueDate: '05 mai 2026',
+    solidarityLevel: 'Éligible aux prestations de base',
+    avatarInitials: 'AC',
+  },
+];
+
+export const newsFeed = [
+  {
+    id: 'NEWS-001',
+    title: 'Campagne de consultation gratuite le samedi 26 avril',
+    category: 'Santé communautaire',
+    publishedAt: '14 avril 2026',
+    excerpt: 'La mutuelle organise une journée de dépistage et de consultation de base avec des partenaires médicaux locaux.',
+    audience: 'Tous les adhérents',
+  },
+  {
+    id: 'NEWS-002',
+    title: 'Nouveau canal de paiement via QR Code',
+    category: 'Cotisations',
+    publishedAt: '09 avril 2026',
+    excerpt: 'Les membres peuvent désormais régler leurs cotisations en scannant un QR Code depuis leur application Mobile Money.',
+    audience: 'Adhérents à jour et nouveaux inscrits',
+  },
+  {
+    id: 'NEWS-003',
+    title: 'Assemblée mensuelle reportée au 30 avril',
+    category: 'Vie associative',
+    publishedAt: '05 avril 2026',
+    excerpt: 'Le bureau informe que la réunion mensuelle est décalée afin de permettre la participation des délégués de zone.',
+    audience: 'Délégués et membres actifs',
+  },
+];
+
+export const upcomingEvents = [
+  {
+    id: 'EVT-001',
+    title: 'Assemblée générale de la mutuelle',
+    date: '30 avril 2026',
+    time: '17:00',
+    location: 'Maison des associations, Yopougon',
+    description: 'Présentation du bilan trimestriel, validation des aides et échanges avec les adhérents.',
+  },
+  {
+    id: 'EVT-002',
+    title: 'Journée santé mère-enfant',
+    date: '26 avril 2026',
+    time: '08:30',
+    location: 'Centre de santé communautaire d’Andokoi',
+    description: 'Consultations prénatales, conseils nutritionnels et orientation vers les structures partenaires.',
+  },
+  {
+    id: 'EVT-003',
+    title: 'Formation des relais communautaires',
+    date: '11 mai 2026',
+    time: '15:00',
+    location: 'Salle polyvalente du quartier Maroc',
+    description: 'Session pratique sur le suivi des cotisations, l’écoute sociale et l’accompagnement des familles vulnérables.',
+  },
+];
+
+export const adminSummary = [
+  {
+    label: 'Membres inscrits',
+    value: '128',
+    caption: 'Dont 92 actifs',
+  },
+  {
+    label: 'Paiements en attente',
+    value: '2',
+    caption: 'Demandes à valider',
+  },
+  {
+    label: 'Demandes entraide',
+    value: '3',
+    caption: '1 urgente, 2 normales',
+  },
+  {
+    label: 'Annonces publiées',
+    value: '11',
+    caption: 'Depuis le début du trimestre',
+  },
+];
+
+export const reports = [
+  {
+    id: 'RPT-001',
+    title: 'Rapport financier du mois',
+    period: 'Avril 2026',
+    summary: 'Synthèse des cotisations, paiements validés et aides attribuées.',
+    createdAt: '17 avril 2026',
+  },
+  {
+    id: 'RPT-002',
+    title: 'Rapport social',
+    period: 'Premier trimestre 2026',
+    summary: 'Suivi des demandes d’entraide, des validations et des cas prioritaires.',
+    createdAt: '12 avril 2026',
+  },
+];

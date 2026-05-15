@@ -1,0 +1,10 @@
+DirectoryIndex dist/index.html
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_URI} !^/Mutuelle/app-mutuelle/api/ [NC]
+RewriteCond %{REQUEST_URI} !^/Mutuelle/app-mutuelle/dist/ [NC]
+RewriteCond %{REQUEST_URI} !^/Mutuelle/app-mutuelle/.htaccess$ [NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ dist/index.html [L]
